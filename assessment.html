@@ -1,0 +1,976 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Control Initiative | Safety Assessment</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-symbol">AICI</span>
+                <span>AI Control Initiative</span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="detection.html">Detection</a></li>
+                <li><a href="prevention.html">Prevention</a></li>
+                <li><a href="response.html">Incident Response</a></li>
+                <li><a href="assessment.html" class="active"
+                       aria-current="page">Safety Assessment</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="page-hero">
+            <div class="container">
+
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Safety Assessment</span>
+                </div>
+
+                <p class="eyebrow">04 — EVALUATE</p>
+
+                <h1>Evaluate before you deploy.</h1>
+
+                <p class="hero-description">
+                    Identify potential risks, evaluate existing
+                    safeguards, and determine whether additional
+                    human review is necessary before deploying
+                    an AI system.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Assessment Introduction -->
+        <section class="section">
+            <div class="container">
+
+                <p class="eyebrow">PRE-DEPLOYMENT EVALUATION</p>
+
+                <h2>Is your AI system ready for human review?</h2>
+
+                <p class="section-description">
+                    This assessment evaluates AI systems against
+                    the six proposed safety requirements of the
+                    AI Control Initiative framework. Recommendations
+                    reflect system capabilities, potential consequences,
+                    and the effectiveness of existing safeguards.
+                </p>
+
+                <div class="notice framework-notice">
+
+                    <h3>Human authorization remains essential.</h3>
+
+                    <p>
+                        Completing this assessment does not certify
+                        an AI system as safe. Organizations must
+                        independently verify their safeguards and
+                        obtain appropriate human authorization before
+                        deployment. High-risk systems should undergo
+                        independent expert evaluation.
+                    </p>
+
+                </div>
+
+                <div class="assessment-overview">
+
+                    <article class="lifecycle-step">
+                        <span class="lifecycle-number">PART A</span>
+                        <h3>Identify system risk</h3>
+                        <p>
+                            Evaluate autonomy, access permissions,
+                            and potential consequences.
+                        </p>
+                    </article>
+
+                    <article class="lifecycle-step">
+                        <span class="lifecycle-number">PART B</span>
+                        <h3>Verify safeguards</h3>
+                        <p>
+                            Evaluate implementation of the six
+                            proposed safety requirements.
+                        </p>
+                    </article>
+
+                    <article class="lifecycle-step">
+                        <span class="lifecycle-number">RESULTS</span>
+                        <h3>Determine next steps</h3>
+                        <p>
+                            Identify missing safeguards and
+                            appropriate human review procedures.
+                        </p>
+                    </article>
+
+                </div>
+
+                <!-- Interactive Safety Assessment -->
+                <div class="incident-tool assessment-tool">
+
+                    <div class="tool-header">
+
+                        <div>
+                            <h3>AI Safety Assessment</h3>
+                            <p>System capabilities and human oversight</p>
+                        </div>
+
+                        <span id="assessment-progress-text">
+                            0 of 11 answered
+                        </span>
+
+                    </div>
+
+                    <div class="tool-progress"
+                         id="assessment-progress"
+                         role="progressbar"
+                         aria-label="Safety assessment progress"
+                         aria-valuemin="0"
+                         aria-valuemax="11"
+                         aria-valuenow="0">
+
+                        <div id="assessment-progress-bar"></div>
+
+                    </div>
+
+                    <form id="safety-form">
+
+                        <!-- PART A -->
+                        <div class="assessment-part-heading">
+
+                            <span class="part-label">PART A</span>
+
+                            <h3>System capabilities and risk</h3>
+
+                            <p>
+                                Answer based on the system's intended
+                                operating environment and capabilities.
+                            </p>
+
+                        </div>
+
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="question-number">01</span>
+                                Can the AI system perform actions
+                                independently of human approval?
+                            </legend>
+
+                            <p class="question-hint">
+                                Consider autonomous execution of tasks,
+                                decisions, and interactions with tools.
+                            </p>
+
+                            <div class="answer-options">
+                                <label>
+                                    <input type="radio" name="a1"
+                                           value="yes" required> Yes
+                                </label>
+                                <label>
+                                    <input type="radio" name="a1"
+                                           value="no"> No
+                                </label>
+                                <label>
+                                    <input type="radio" name="a1"
+                                           value="unknown"> Uncertain
+                                </label>
+                            </div>
+
+                        </fieldset>
+
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="question-number">02</span>
+                                Can the AI system access external tools,
+                                networks, or sensitive resources?
+                            </legend>
+
+                            <p class="question-hint">
+                                Consider databases, external applications,
+                                credentials, and computational resources.
+                            </p>
+
+                            <div class="answer-options">
+                                <label>
+                                    <input type="radio" name="a2"
+                                           value="yes" required> Yes
+                                </label>
+                                <label>
+                                    <input type="radio" name="a2"
+                                           value="no"> No
+                                </label>
+                                <label>
+                                    <input type="radio" name="a2"
+                                           value="unknown"> Uncertain
+                                </label>
+                            </div>
+
+                        </fieldset>
+
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="question-number">03</span>
+                                Does the AI system have significant
+                                autonomous capabilities, such as
+                                independently executing code?
+                            </legend>
+
+                            <p class="question-hint">
+                                Consider its ability to carry out
+                                complex actions with limited supervision.
+                            </p>
+
+                            <div class="answer-options">
+                                <label>
+                                    <input type="radio" name="a3"
+                                           value="yes" required> Yes
+                                </label>
+                                <label>
+                                    <input type="radio" name="a3"
+                                           value="no"> No
+                                </label>
+                                <label>
+                                    <input type="radio" name="a3"
+                                           value="unknown"> Uncertain
+                                </label>
+                            </div>
+
+                        </fieldset>
+
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="question-number">04</span>
+                                Could unexpected system behavior
+                                result in significant harm?
+                            </legend>
+
+                            <p class="question-hint">
+                                Consider consequences for individuals,
+                                organizations, infrastructure, and data.
+                            </p>
+
+                            <div class="answer-options">
+                                <label>
+                                    <input type="radio" name="a4"
+                                           value="yes" required> Yes
+                                </label>
+                                <label>
+                                    <input type="radio" name="a4"
+                                           value="no"> No
+                                </label>
+                                <label>
+                                    <input type="radio" name="a4"
+                                           value="unknown"> Uncertain
+                                </label>
+                            </div>
+
+                        </fieldset>
+
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="question-number">05</span>
+                                Has testing identified unresolved
+                                failures of containment, monitoring,
+                                or human intervention?
+                            </legend>
+
+                            <p class="question-hint">
+                                Consider unauthorized activity,
+                                failed shutdown mechanisms, and
+                                compromised monitoring. Select
+                                Uncertain if evidence is insufficient.
+                            </p>
+
+                            <div class="answer-options">
+                                <label>
+                                    <input type="radio" name="a5"
+                                           value="yes" required> Yes
+                                </label>
+                                <label>
+                                    <input type="radio" name="a5"
+                                           value="no"> No
+                                </label>
+                                <label>
+                                    <input type="radio" name="a5"
+                                           value="unknown"> Uncertain
+                                </label>
+                            </div>
+
+                        </fieldset>
+
+                        <!-- PART B -->
+                        <div class="assessment-part-heading">
+
+                            <span class="part-label">PART B</span>
+
+                            <h3>Safety requirements checklist</h3>
+
+                            <p>
+                                Evaluate each requirement using documented
+                                evidence. Select Verified only when the
+                                applicable safeguards have been implemented
+                                and independently checked.
+                            </p>
+
+                            <a href="prevention.html" class="card-link">
+                                Review all six safety requirements →
+                            </a>
+
+                        </div>
+
+                        <!-- SR-01 -->
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="requirement-tag">SR-01</span>
+                                Human Oversight & Intervention
+                            </legend>
+
+                            <p class="question-hint">
+                                Are designated human supervisors,
+                                approval procedures, and effective
+                                intervention mechanisms established
+                                and verified?
+                            </p>
+
+                            <div class="answer-options">
+                                <label>
+                                    <input type="radio" name="sr1"
+                                           value="verified" required>
+                                    Verified
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr1"
+                                           value="partial">
+                                    Partially implemented
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr1"
+                                           value="missing">
+                                    Not implemented
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr1"
+                                           value="unknown">
+                                    Uncertain
+                                </label>
+                            </div>
+
+                        </fieldset>
+
+                        <!-- SR-02 -->
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="requirement-tag">SR-02</span>
+                                Sandbox Containment
+                            </legend>
+
+                            <p class="question-hint">
+                                Are appropriate execution boundaries,
+                                access restrictions, and containment
+                                mechanisms established and tested?
+                            </p>
+
+                            <div class="answer-options">
+                                <label>
+                                    <input type="radio" name="sr2"
+                                           value="verified" required>
+                                    Verified
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr2"
+                                           value="partial">
+                                    Partially implemented
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr2"
+                                           value="missing">
+                                    Not implemented
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr2"
+                                           value="unknown">
+                                    Uncertain
+                                </label>
+                            </div>
+
+                        </fieldset>
+
+                        <!-- SR-03 -->
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="requirement-tag">SR-03</span>
+                                Independent Monitoring & Logging
+                            </legend>
+
+                            <p class="question-hint">
+                                Can human operators independently
+                                verify system activity, identify
+                                abnormal behavior, and access
+                                reliable activity records?
+                            </p>
+
+                            <div class="answer-options">
+                                <label>
+                                    <input type="radio" name="sr3"
+                                           value="verified" required>
+                                    Verified
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr3"
+                                           value="partial">
+                                    Partially implemented
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr3"
+                                           value="missing">
+                                    Not implemented
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr3"
+                                           value="unknown">
+                                    Uncertain
+                                </label>
+                            </div>
+
+                        </fieldset>
+
+                        <!-- SR-04 -->
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="requirement-tag">SR-04</span>
+                                Pre-Deployment Safety Testing
+                            </legend>
+
+                            <p class="question-hint">
+                                Have appropriate safety evaluations
+                                been conducted and documented, with
+                                identified safety failures addressed?
+                            </p>
+
+                            <div class="answer-options">
+                                <label>
+                                    <input type="radio" name="sr4"
+                                           value="verified" required>
+                                    Verified
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr4"
+                                           value="partial">
+                                    Partially implemented
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr4"
+                                           value="missing">
+                                    Not implemented
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr4"
+                                           value="unknown">
+                                    Uncertain
+                                </label>
+                            </div>
+
+                        </fieldset>
+
+                        <!-- SR-05 -->
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="requirement-tag">SR-05</span>
+                                Restricted Autonomy & Permissions
+                            </legend>
+
+                            <p class="question-hint">
+                                Does the system have only the minimum
+                                permissions and resource access
+                                necessary to perform its authorized
+                                tasks, with appropriate limits on
+                                autonomous actions?
+                            </p>
+
+                            <div class="answer-options">
+                                <label>
+                                    <input type="radio" name="sr5"
+                                           value="verified" required>
+                                    Verified
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr5"
+                                           value="partial">
+                                    Partially implemented
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr5"
+                                           value="missing">
+                                    Not implemented
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr5"
+                                           value="unknown">
+                                    Uncertain
+                                </label>
+                            </div>
+
+                        </fieldset>
+
+                        <!-- SR-06 -->
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="requirement-tag">SR-06</span>
+                                Organizational Accountability
+                            </legend>
+
+                            <p class="question-hint">
+                                Are safety responsibilities, incident
+                                reporting procedures, deployment
+                                approvals, and corrective action
+                                processes documented and assigned?
+                            </p>
+
+                            <div class="answer-options">
+                                <label>
+                                    <input type="radio" name="sr6"
+                                           value="verified" required>
+                                    Verified
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr6"
+                                           value="partial">
+                                    Partially implemented
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr6"
+                                           value="missing">
+                                    Not implemented
+                                </label>
+                                <label>
+                                    <input type="radio" name="sr6"
+                                           value="unknown">
+                                    Uncertain
+                                </label>
+                            </div>
+
+                        </fieldset>
+
+                        <div class="tool-actions">
+
+                            <button type="submit"
+                                    class="btn btn-primary">
+                                Generate Safety Assessment →
+                            </button>
+
+                            <button type="reset"
+                                    class="btn btn-secondary">
+                                Reset Assessment
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                    <!-- Dynamic Results -->
+                    <section id="safety-result"
+                             class="incident-result"
+                             aria-live="polite"
+                             tabindex="-1"
+                             hidden>
+
+                        <p class="eyebrow">ASSESSMENT RESULTS</p>
+
+                        <div class="assessment-result-grid">
+
+                            <div class="assessment-metric">
+                                <span>Preliminary risk profile</span>
+                                <span id="safety-risk-label"
+                                      class="risk-label"></span>
+                            </div>
+
+                            <div class="assessment-metric">
+                                <span>Requirements reported verified</span>
+                                <strong id="verified-count"></strong>
+                            </div>
+
+                            <div class="assessment-metric">
+                                <span>Independent expert review</span>
+                                <strong id="expert-review-status"></strong>
+                            </div>
+
+                        </div>
+
+                        <h3 id="safety-result-title"></h3>
+
+                        <p id="safety-result-description"></p>
+
+                        <div class="result-explanation">
+
+                            <h4>Why this recommendation?</h4>
+
+                            <ul id="safety-reasons"></ul>
+
+                        </div>
+
+                        <h4>Safety requirement status</h4>
+
+                        <div id="requirement-results"></div>
+
+                        <h4>Recommended next steps</h4>
+
+                        <ol id="safety-actions"></ol>
+
+                        <div class="tool-actions">
+
+                            <button type="button"
+                                    id="download-assessment"
+                                    class="btn btn-primary">
+                                Download Assessment Report
+                            </button>
+
+                            <a href="prevention.html"
+                               class="btn btn-secondary">
+                                Review Safety Requirements
+                            </a>
+
+                        </div>
+
+                        <p class="result-disclaimer">
+                            Results reflect self-reported information.
+                            This assessment is not a validated risk
+                            model, legal compliance determination,
+                            or authorization to deploy an AI system.
+                        </p>
+
+                    </section>
+
+                </div>
+
+                <p class="privacy-note">
+                    Privacy: Your responses are processed locally
+                    in your browser. This tool does not submit or
+                    store assessment responses on a server.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Independent Expert Panel -->
+        <section class="section framework">
+            <div class="container">
+
+                <p class="eyebrow">INDEPENDENT HUMAN REVIEW</p>
+
+                <h2>Expert evaluation for high-risk systems.</h2>
+
+                <p class="section-description">
+                    Under our proposed framework, AI systems with
+                    significant autonomous capabilities, potential
+                    for substantial harm, or unresolved control
+                    failures should undergo independent expert
+                    evaluation before deployment.
+                </p>
+
+                <div class="investigation-grid">
+
+                    <article class="investigation-card">
+
+                        <span class="investigation-category">
+                            PANEL COMPOSITION
+                        </span>
+
+                        <h3>Who should evaluate the system?</h3>
+
+                        <ul>
+                            <li>AI safety researchers</li>
+                            <li>Cybersecurity specialists</li>
+                            <li>Human factors engineers</li>
+                            <li>Risk management specialists</li>
+                            <li>
+                                Relevant domain experts and
+                                affected stakeholder representatives
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <article class="investigation-card">
+
+                        <span class="investigation-category">
+                            EVALUATION CRITERIA
+                        </span>
+
+                        <h3>What should the panel review?</h3>
+
+                        <ul>
+                            <li>System capabilities and intended use</li>
+                            <li>Documented safety testing results</li>
+                            <li>Effectiveness of human oversight</li>
+                            <li>Containment and monitoring safeguards</li>
+                            <li>
+                                Potential consequences and
+                                unresolved uncertainties
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <article class="investigation-card">
+
+                        <span class="investigation-category">
+                            REVIEW INDEPENDENCE
+                        </span>
+
+                        <h3>How should independence be maintained?</h3>
+
+                        <ul>
+                            <li>
+                                Disclose potential conflicts
+                                of interest.
+                            </li>
+                            <li>
+                                Provide reviewers with sufficient
+                                evidence and documentation.
+                            </li>
+                            <li>
+                                Separate safety evaluation
+                                from commercial incentives.
+                            </li>
+                            <li>
+                                Document the reasoning behind
+                                review recommendations.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <article class="investigation-card">
+
+                        <span class="investigation-category">
+                            HUMAN AUTHORIZATION
+                        </span>
+
+                        <h3>What decisions can reviewers recommend?</h3>
+
+                        <ul>
+                            <li>
+                                Proceed to documented
+                                deployment authorization.
+                            </li>
+                            <li>
+                                Restrict system capabilities.
+                            </li>
+                            <li>
+                                Require additional safeguards
+                                or safety testing.
+                            </li>
+                            <li>
+                                Suspend deployment until
+                                identified failures are resolved.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                </div>
+
+                <div class="notice framework-notice">
+
+                    <h3>Supporting innovation through proportional review.</h3>
+
+                    <p>
+                        Independent evaluation should focus on systems
+                        with substantial risks rather than unnecessarily
+                        restricting all AI development. The objective
+                        is to preserve human control while allowing
+                        responsible technological advancement.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Continuous Reassessment -->
+        <section class="section">
+            <div class="container">
+
+                <p class="eyebrow">CONTINUOUS EVALUATION</p>
+
+                <h2>Safety is an ongoing responsibility.</h2>
+
+                <p class="section-description">
+                    Organizations should repeat safety evaluations
+                    when system capabilities, operating environments,
+                    or evidence of potential risks change.
+                </p>
+
+                <div class="principles-grid">
+
+                    <div class="principle">
+                        <h3>Capability Changes</h3>
+                        <p>
+                            Reassess safeguards when AI systems
+                            gain new tools, permissions, or
+                            autonomous capabilities.
+                        </p>
+                    </div>
+
+                    <div class="principle">
+                        <h3>Safety Incidents</h3>
+                        <p>
+                            Repeat the assessment following
+                            suspected or confirmed failures
+                            of human control.
+                        </p>
+                    </div>
+
+                    <div class="principle">
+                        <h3>Environmental Changes</h3>
+                        <p>
+                            Evaluate risks when systems are
+                            introduced into new operational
+                            environments or applications.
+                        </p>
+                    </div>
+
+                    <div class="principle">
+                        <h3>Periodic Human Review</h3>
+                        <p>
+                            Establish regular reviews appropriate
+                            to system risk, operational complexity,
+                            and potential consequences.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Research Foundation -->
+        <section class="section framework">
+            <div class="container">
+
+                <p class="eyebrow">RESEARCH FOUNDATION</p>
+
+                <h2>Supporting resources</h2>
+
+                <div class="resource-list">
+
+                    <a href="https://doi.org/10.6028/NIST.AI.600-1"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <strong>
+                            NIST Generative AI Risk Management Profile
+                        </strong>
+
+                        <p>
+                            Guidance for risk assessment,
+                            safety evaluations, and AI governance.
+                        </p>
+
+                    </a>
+
+                    <a href="https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <strong>
+                            OWASP AI Agent Security Cheat Sheet
+                        </strong>
+
+                        <p>
+                            Guidance for evaluating AI agent
+                            safeguards and security controls.
+                        </p>
+
+                    </a>
+
+                    <a href="https://owaspai.org/docs/1_general_controls/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <strong>OWASP AI Exchange</strong>
+
+                        <p>
+                            Technical guidance for restricting
+                            unintended AI behavior and maintaining
+                            appropriate oversight.
+                        </p>
+
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="disclaimer">
+            <div class="container">
+
+                <strong>Academic prototype</strong>
+
+                <p>
+                    This assessment and independent expert review
+                    framework were developed by Team 10 for Human
+                    Systems Engineering at the University of
+                    Pennsylvania. The proposed decision rules
+                    have not been empirically validated and
+                    do not constitute official regulations.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <div>
+                <h3>AI Control Initiative</h3>
+                <p>Advancing AI. Preserving human control.</p>
+            </div>
+
+            <div class="footer-academic">
+                <p>University of Pennsylvania</p>
+                <p>ESE 5430 | Human Systems Engineering</p>
+                <p>Team 10 · 2026</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

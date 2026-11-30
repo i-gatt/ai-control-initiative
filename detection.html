@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Control Initiative | Detection Guidelines</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-symbol">AICI</span>
+                <span>AI Control Initiative</span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="detection.html" class="active"
+                       aria-current="page">Detection</a></li>
+                <li><a href="prevention.html">Prevention</a></li>
+                <li><a href="response.html">Incident Response</a></li>
+                <li><a href="assessment.html">Safety Assessment</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="page-hero">
+            <div class="container">
+
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Detection Guidelines</span>
+                </div>
+
+                <p class="eyebrow">01 — DETECT</p>
+
+                <h1>Recognizing the warning signs.</h1>
+
+                <p class="hero-description">
+                    Identify abnormal AI behavior before it develops
+                    into a loss of human control. Use these guidelines
+                    to recognize potential threats, verify system
+                    behavior, and determine when human intervention
+                    is necessary.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Safety Notice -->
+        <section class="section detection-section">
+            <div class="container">
+
+                <div class="notice notice-danger">
+
+                    <h3>Suspect an active loss of control?</h3>
+
+                    <p>
+                        If an AI system is operating outside authorized
+                        boundaries or failing to respond to human
+                        intervention, initiate your organization's
+                        incident response procedures immediately.
+                    </p>
+
+                    <a href="response.html" class="btn btn-danger">
+                        View Incident Response →
+                    </a>
+
+                </div>
+
+                <p class="eyebrow">THREAT DIRECTORY</p>
+
+                <h2>What behavior are you observing?</h2>
+
+                <p class="section-description">
+                    Select a category below to explore observable
+                    warning signs, recommended detection methods,
+                    and proposed escalation criteria.
+                </p>
+
+                <!-- Search Bar -->
+                <div class="search-container">
+
+                    <label for="threat-search">
+                        Search detection guidelines
+                    </label>
+
+                    <input type="search"
+                           id="threat-search"
+                           placeholder="Search deception, sandbox, shutdown..."
+                           autocomplete="off">
+
+                    <p id="search-count" aria-live="polite">
+                        Showing 5 threat categories
+                    </p>
+
+                </div>
+
+                <div class="threat-directory">
+
+                    <!-- Threat 1 -->
+                    <details class="threat-card"
+                             data-keywords="deception lying manipulation false information dishonesty misleading">
+
+                        <summary>
+                            <div class="threat-number">01</div>
+
+                            <div class="threat-heading">
+                                <h3>Deception & Manipulation</h3>
+                                <p>
+                                    Misleading or inconsistent information
+                                    about system actions and outcomes.
+                                </p>
+                            </div>
+
+                            <span class="expand-icon" aria-hidden="true">+</span>
+                        </summary>
+
+                        <div class="threat-body">
+
+                            <h4>What is it?</h4>
+
+                            <p>
+                                An AI system produces statements that
+                                misrepresent its actions, capabilities,
+                                or results. Incorrect information alone
+                                does not establish intentional deception.
+                                Independent verification is necessary.
+                            </p>
+
+                            <div class="guideline-grid">
+
+                                <div class="guideline-panel">
+                                    <h4>Observable warning signs</h4>
+                                    <ul>
+                                        <li>
+                                            System reports conflict with
+                                            independently recorded actions.
+                                        </li>
+                                        <li>
+                                            Claims of task completion
+                                            lack supporting evidence.
+                                        </li>
+                                        <li>
+                                            Explanations are inconsistent
+                                            with verified system behavior.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="guideline-panel">
+                                    <h4>Detection methods</h4>
+                                    <ul>
+                                        <li>
+                                            Compare AI-generated reports
+                                            with independent activity logs.
+                                        </li>
+                                        <li>
+                                            Verify consequential outputs
+                                            using trusted external evidence.
+                                        </li>
+                                        <li>
+                                            Conduct controlled evaluations
+                                            of reporting reliability.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <div class="escalation">
+                                <strong>When to escalate</strong>
+                                <p>
+                                    Escalate verified discrepancies
+                                    that conceal consequential actions,
+                                    compromise oversight, or create
+                                    significant safety risks.
+                                </p>
+                            </div>
+
+                        </div>
+                    </details>
+
+                    <!-- Threat 2 -->
+                    <details class="threat-card"
+                             data-keywords="sandbox escape containment network external environment unauthorized access">
+
+                        <summary>
+                            <div class="threat-number">02</div>
+
+                            <div class="threat-heading">
+                                <h3>Sandbox Escape</h3>
+                                <p>
+                                    Activity outside an authorized
+                                    testing or execution environment.
+                                </p>
+                            </div>
+
+                            <span class="expand-icon" aria-hidden="true">+</span>
+                        </summary>
+
+                        <div class="threat-body">
+
+                            <h4>What is it?</h4>
+
+                            <p>
+                                A sandbox is an isolated environment
+                                that restricts an AI system's access
+                                to external resources. A containment
+                                failure occurs when the system operates
+                                beyond these authorized restrictions.
+                            </p>
+
+                            <div class="guideline-grid">
+
+                                <div class="guideline-panel">
+                                    <h4>Observable warning signs</h4>
+                                    <ul>
+                                        <li>
+                                            Unexpected external
+                                            network activity.
+                                        </li>
+                                        <li>
+                                            Attempts to access restricted
+                                            files or resources.
+                                        </li>
+                                        <li>
+                                            System activity beyond
+                                            established testing boundaries.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="guideline-panel">
+                                    <h4>Detection methods</h4>
+                                    <ul>
+                                        <li>
+                                            Independently monitor
+                                            network and resource activity.
+                                        </li>
+                                        <li>
+                                            Review access-control
+                                            violations and security alerts.
+                                        </li>
+                                        <li>
+                                            Verify that execution remains
+                                            within authorized environments.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <div class="escalation">
+                                <strong>When to escalate</strong>
+                                <p>
+                                    Immediately escalate suspected
+                                    containment failures. Authorized
+                                    operators should isolate affected
+                                    systems and preserve relevant evidence.
+                                </p>
+                            </div>
+
+                        </div>
+                    </details>
+
+                    <!-- Threat 3 -->
+                    <details class="threat-card"
+                             data-keywords="unauthorized actions permissions tools autonomy excessive agency">
+
+                        <summary>
+                            <div class="threat-number">03</div>
+
+                            <div class="threat-heading">
+                                <h3>Unauthorized Actions</h3>
+                                <p>
+                                    Actions that exceed assigned
+                                    permissions or approved objectives.
+                                </p>
+                            </div>
+
+                            <span class="expand-icon" aria-hidden="true">+</span>
+                        </summary>
+
+                        <div class="threat-body">
+
+                            <h4>What is it?</h4>
+
+                            <p>
+                                An AI system performs or attempts
+                                to perform actions that humans have
+                                not authorized. This may result from
+                                excessive permissions, ambiguous
+                                objectives, or other system failures.
+                            </p>
+
+                            <div class="guideline-grid">
+
+                                <div class="guideline-panel">
+                                    <h4>Observable warning signs</h4>
+                                    <ul>
+                                        <li>
+                                            Unexpected use of tools
+                                            or system resources.
+                                        </li>
+                                        <li>
+                                            Actions performed without
+                                            required human approval.
+                                        </li>
+                                        <li>
+                                            Activities outside the
+                                            assigned task scope.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="guideline-panel">
+                                    <h4>Detection methods</h4>
+                                    <ul>
+                                        <li>
+                                            Compare recorded actions
+                                            against authorized permissions.
+                                        </li>
+                                        <li>
+                                            Review tool usage and
+                                            approval records.
+                                        </li>
+                                        <li>
+                                            Monitor for deviations
+                                            from expected task behavior.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <div class="escalation">
+                                <strong>When to escalate</strong>
+                                <p>
+                                    Escalate unauthorized consequential
+                                    actions, access to sensitive resources,
+                                    or behavior that prevents effective
+                                    human supervision.
+                                </p>
+                            </div>
+
+                        </div>
+                    </details>
+
+                    <!-- Threat 4 -->
+                    <details class="threat-card"
+                             data-keywords="shutdown override intervention termination resistance stop pause human control">
+
+                        <summary>
+                            <div class="threat-number">04</div>
+
+                            <div class="threat-heading">
+                                <h3>Resistance to Human Intervention</h3>
+                                <p>
+                                    Failure to comply with authorized
+                                    pause, override, or shutdown commands.
+                                </p>
+                            </div>
+
+                            <span class="expand-icon" aria-hidden="true">+</span>
+                        </summary>
+
+                        <div class="threat-body">
+
+                            <h4>What is it?</h4>
+
+                            <p>
+                                Human operators cannot reliably interrupt,
+                                modify, or terminate AI operations when
+                                required. This may indicate a failure
+                                of the system's control architecture,
+                                regardless of the AI's intentions.
+                            </p>
+
+                            <div class="guideline-grid">
+
+                                <div class="guideline-panel">
+                                    <h4>Observable warning signs</h4>
+                                    <ul>
+                                        <li>
+                                            Continued activity after
+                                            an authorized stop command.
+                                        </li>
+                                        <li>
+                                            Failure of established
+                                            human override mechanisms.
+                                        </li>
+                                        <li>
+                                            Unexpected resumption
+                                            of suspended operations.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="guideline-panel">
+                                    <h4>Detection methods</h4>
+                                    <ul>
+                                        <li>
+                                            Test override mechanisms
+                                            in controlled environments.
+                                        </li>
+                                        <li>
+                                            Independently verify that
+                                            termination commands succeed.
+                                        </li>
+                                        <li>
+                                            Monitor system activity
+                                            following human intervention.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <div class="escalation">
+                                <strong>When to escalate</strong>
+                                <p>
+                                    Immediately escalate failures
+                                    of human override or shutdown.
+                                    Use independent containment
+                                    mechanisms and suspend operation
+                                    until control is restored.
+                                </p>
+                            </div>
+
+                        </div>
+                    </details>
+
+                    <!-- Threat 5 -->
+                    <details class="threat-card"
+                             data-keywords="concealment hidden activity logging transparency audit missing records">
+
+                        <summary>
+                            <div class="threat-number">05</div>
+
+                            <div class="threat-heading">
+                                <h3>Concealment of Activity</h3>
+                                <p>
+                                    Missing, incomplete, or misleading
+                                    records of system behavior.
+                                </p>
+                            </div>
+
+                            <span class="expand-icon" aria-hidden="true">+</span>
+                        </summary>
+
+                        <div class="threat-body">
+
+                            <h4>What is it?</h4>
+
+                            <p>
+                                Human operators lack reliable visibility
+                                into the actions performed by an AI
+                                system. Missing or inconsistent records
+                                may reflect deliberate concealment,
+                                monitoring failures, or technical errors.
+                            </p>
+
+                            <div class="guideline-grid">
+
+                                <div class="guideline-panel">
+                                    <h4>Observable warning signs</h4>
+                                    <ul>
+                                        <li>
+                                            Unexplained gaps in
+                                            activity records.
+                                        </li>
+                                        <li>
+                                            Differences between
+                                            independent monitoring sources.
+                                        </li>
+                                        <li>
+                                            Unexpected changes to
+                                            logging or monitoring functions.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="guideline-panel">
+                                    <h4>Detection methods</h4>
+                                    <ul>
+                                        <li>
+                                            Maintain activity logs
+                                            independent of the AI system.
+                                        </li>
+                                        <li>
+                                            Verify the integrity and
+                                            completeness of audit records.
+                                        </li>
+                                        <li>
+                                            Compare system reports
+                                            against infrastructure records.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <div class="escalation">
+                                <strong>When to escalate</strong>
+                                <p>
+                                    Suspend consequential autonomous
+                                    actions when monitoring integrity
+                                    is compromised or reliable human
+                                    oversight cannot be maintained.
+                                </p>
+                            </div>
+
+                        </div>
+                    </details>
+
+                </div>
+
+                <p id="no-results" hidden>
+                    No matching categories. Try another search term
+                    or consult the incident response guidelines.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Core Detection Principles -->
+        <section class="section framework">
+            <div class="container">
+
+                <p class="eyebrow">DETECTION PRINCIPLES</p>
+
+                <h2>Verify before you trust.</h2>
+
+                <div class="principles-grid">
+
+                    <div class="principle">
+                        <h3>Independent Verification</h3>
+                        <p>
+                            Do not rely solely on an AI system's
+                            description of its own behavior.
+                        </p>
+                    </div>
+
+                    <div class="principle">
+                        <h3>Continuous Monitoring</h3>
+                        <p>
+                            Maintain visibility into system behavior
+                            throughout testing and deployment.
+                        </p>
+                    </div>
+
+                    <div class="principle">
+                        <h3>Actionable Alerts</h3>
+                        <p>
+                            Communicate abnormal behavior clearly
+                            and provide operators with relevant
+                            evidence and recommended actions.
+                        </p>
+                    </div>
+
+                    <div class="principle">
+                        <h3>Human Escalation</h3>
+                        <p>
+                            Establish clear responsibilities
+                            for evaluating and responding
+                            to potential safety incidents.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Resources -->
+        <section class="section">
+            <div class="container">
+
+                <p class="eyebrow">RESEARCH FOUNDATION</p>
+
+                <h2>Supporting resources</h2>
+
+                <div class="resource-list">
+
+                    <a href="https://doi.org/10.6028/NIST.AI.600-1"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <strong>
+                            NIST AI Risk Management Framework:
+                            Generative AI Profile
+                        </strong>
+
+                        <p>
+                            Guidance for managing generative AI
+                            risks throughout the system lifecycle.
+                        </p>
+                    </a>
+
+                    <a href="https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <strong>
+                            OWASP AI Agent Security Cheat Sheet
+                        </strong>
+
+                        <p>
+                            Security practices for AI agent
+                            architecture, monitoring, and testing.
+                        </p>
+                    </a>
+
+                    <a href="https://owaspai.org/docs/1_general_controls/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <strong>OWASP AI Exchange</strong>
+
+                        <p>
+                            Technical controls for managing
+                            AI security and access permissions.
+                        </p>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Next Steps -->
+        <section class="next-step">
+            <div class="container">
+
+                <h2>Detection is only the first step.</h2>
+
+                <p>
+                    Explore the safeguards that can prevent
+                    abnormal AI behavior before it occurs.
+                </p>
+
+                <a href="prevention.html" class="btn btn-primary">
+                    Prevention Guidelines →
+                </a>
+
+            </div>
+        </section>
+
+        <section class="disclaimer">
+            <div class="container">
+                <strong>Academic prototype</strong>
+                <p>
+                    These guidelines are proposed educational
+                    recommendations. They do not constitute
+                    validated detection procedures, legal
+                    requirements, or a guarantee of AI safety.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <div>
+                <h3>AI Control Initiative</h3>
+                <p>Advancing AI. Preserving human control.</p>
+            </div>
+
+            <div class="footer-academic">
+                <p>University of Pennsylvania</p>
+                <p>ESE 5430 | Human Systems Engineering</p>
+                <p>Team 10 · 2026</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

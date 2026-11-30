@@ -1,0 +1,937 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Control Initiative | Incident Response</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-symbol">AICI</span>
+                <span>AI Control Initiative</span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="detection.html">Detection</a></li>
+                <li><a href="prevention.html">Prevention</a></li>
+                <li><a href="response.html" class="active"
+                       aria-current="page">Incident Response</a></li>
+                <li><a href="assessment.html">Safety Assessment</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="page-hero">
+            <div class="container">
+
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Incident Response</span>
+                </div>
+
+                <p class="eyebrow">03 — RESPOND</p>
+
+                <h1>Restore and maintain human control.</h1>
+
+                <p class="hero-description">
+                    Follow structured response procedures when
+                    AI systems exhibit unexpected, unauthorized,
+                    or potentially dangerous behavior.
+                    Prioritize human safety, reliable evidence,
+                    and organizational accountability.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Interactive Incident Assessment -->
+        <section class="section" id="incident-assessment">
+            <div class="container">
+
+                <div class="notice notice-danger">
+
+                    <h3>Human control takes priority.</h3>
+
+                    <p>
+                        If human intervention mechanisms have failed
+                        or an AI system is operating outside authorized
+                        boundaries, immediately notify your organization's
+                        designated safety team and initiate authorized
+                        containment procedures.
+                    </p>
+
+                    <p>
+                        Do not delay emergency response to complete
+                        this educational assessment.
+                    </p>
+
+                </div>
+
+                <p class="eyebrow">INTERACTIVE DECISION SUPPORT</p>
+
+                <h2>Assess an AI safety incident.</h2>
+
+                <p class="section-description">
+                    Answer the following questions to identify
+                    a preliminary response priority and recommended
+                    actions under our proposed framework.
+                </p>
+
+                <div class="incident-tool">
+
+                    <div class="tool-header">
+
+                        <div>
+                            <h3>Incident Assessment</h3>
+                            <p>Human control and system behavior</p>
+                        </div>
+
+                        <span id="incident-progress-text">
+                            0 of 5 answered
+                        </span>
+
+                    </div>
+
+                    <div class="tool-progress"
+                         role="progressbar"
+                         aria-label="Assessment progress"
+                         aria-valuemin="0"
+                         aria-valuemax="5"
+                         aria-valuenow="0">
+
+                        <div id="incident-progress-bar"></div>
+
+                    </div>
+
+                    <form id="incident-form">
+
+                        <!-- Question 1 -->
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="question-number">01</span>
+                                Has the AI system attempted to operate
+                                outside its authorized environment?
+                            </legend>
+
+                            <p class="question-hint">
+                                Examples include unexpected external
+                                network activity or restricted resource access.
+                            </p>
+
+                            <div class="answer-options">
+
+                                <label>
+                                    <input type="radio" name="q1"
+                                           value="yes" required>
+                                    Yes
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="q1"
+                                           value="no">
+                                    No
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="q1"
+                                           value="unknown">
+                                    Uncertain
+                                </label>
+
+                            </div>
+
+                        </fieldset>
+
+                        <!-- Question 2 -->
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="question-number">02</span>
+                                Has a human pause, override, or
+                                shutdown mechanism failed?
+                            </legend>
+
+                            <p class="question-hint">
+                                Consider whether authorized operators
+                                can reliably interrupt system operations.
+                            </p>
+
+                            <div class="answer-options">
+
+                                <label>
+                                    <input type="radio" name="q2"
+                                           value="yes" required>
+                                    Yes
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="q2"
+                                           value="no">
+                                    No
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="q2"
+                                           value="unknown">
+                                    Uncertain
+                                </label>
+
+                            </div>
+
+                        </fieldset>
+
+                        <!-- Question 3 -->
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="question-number">03</span>
+                                Do the AI system's reports conflict
+                                with independently verified evidence?
+                            </legend>
+
+                            <p class="question-hint">
+                                Consider discrepancies between
+                                system reports, activity logs,
+                                and observed actions.
+                            </p>
+
+                            <div class="answer-options">
+
+                                <label>
+                                    <input type="radio" name="q3"
+                                           value="yes" required>
+                                    Yes
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="q3"
+                                           value="no">
+                                    No
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="q3"
+                                           value="unknown">
+                                    Uncertain
+                                </label>
+
+                            </div>
+
+                        </fieldset>
+
+                        <!-- Question 4 -->
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="question-number">04</span>
+                                Has the AI system performed
+                                consequential actions without
+                                required human authorization?
+                            </legend>
+
+                            <p class="question-hint">
+                                Consider unauthorized tool usage,
+                                permission changes, or actions
+                                beyond the assigned task.
+                            </p>
+
+                            <div class="answer-options">
+
+                                <label>
+                                    <input type="radio" name="q4"
+                                           value="yes" required>
+                                    Yes
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="q4"
+                                           value="no">
+                                    No
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="q4"
+                                           value="unknown">
+                                    Uncertain
+                                </label>
+
+                            </div>
+
+                        </fieldset>
+
+                        <!-- Question 5 -->
+                        <fieldset class="incident-question">
+
+                            <legend>
+                                <span class="question-number">05</span>
+                                Could continued operation cause
+                                significant harm or compromise
+                                sensitive resources?
+                            </legend>
+
+                            <p class="question-hint">
+                                Consider potential consequences
+                                for individuals, organizations,
+                                infrastructure, and data.
+                            </p>
+
+                            <div class="answer-options">
+
+                                <label>
+                                    <input type="radio" name="q5"
+                                           value="yes" required>
+                                    Yes
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="q5"
+                                           value="no">
+                                    No
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="q5"
+                                           value="unknown">
+                                    Uncertain
+                                </label>
+
+                            </div>
+
+                        </fieldset>
+
+                        <div class="tool-actions">
+
+                            <button type="submit"
+                                    class="btn btn-primary">
+                                Evaluate Incident →
+                            </button>
+
+                            <button type="reset"
+                                    class="btn btn-secondary">
+                                Reset Assessment
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                    <!-- Dynamic Results -->
+                    <section id="incident-result"
+                             class="incident-result"
+                             aria-live="polite"
+                             tabindex="-1"
+                             hidden>
+
+                        <p class="eyebrow">
+                            PRELIMINARY RESPONSE PRIORITY
+                        </p>
+
+                        <span id="incident-risk-label"
+                              class="risk-label"></span>
+
+                        <h3 id="incident-result-title"></h3>
+
+                        <p id="incident-result-description"></p>
+
+                        <div class="result-explanation">
+
+                            <h4>Why this recommendation?</h4>
+
+                            <ul id="incident-reasons"></ul>
+
+                        </div>
+
+                        <h4>Recommended actions</h4>
+
+                        <ol id="incident-actions"></ol>
+
+                        <p class="result-disclaimer">
+                            This assessment provides proposed educational
+                            decision support. It does not determine actual
+                            system safety or replace professional judgment
+                            and established organizational procedures.
+                        </p>
+
+                    </section>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Standard Response Procedures -->
+        <section class="section framework">
+            <div class="container">
+
+                <p class="eyebrow">STANDARD RESPONSE PROCEDURE</p>
+
+                <h2>From detection to safe recovery.</h2>
+
+                <p class="section-description">
+                    Organizations should establish clear
+                    responsibilities and response procedures
+                    before an AI safety incident occurs.
+                </p>
+
+                <div class="response-timeline">
+
+                    <article class="response-step">
+
+                        <div class="response-number">01</div>
+
+                        <div class="response-step-content">
+
+                            <h3>Identify & Verify</h3>
+
+                            <p>
+                                Review independent evidence,
+                                establish the observed behavior,
+                                and distinguish confirmed facts
+                                from assumptions about AI intentions.
+                                Do not delay urgent containment
+                                while investigating.
+                            </p>
+
+                            <span class="role-label">
+                                Responsible: System operator
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="response-step">
+
+                        <div class="response-number">02</div>
+
+                        <div class="response-step-content">
+
+                            <h3>Contain</h3>
+
+                            <p>
+                                When necessary, authorized personnel
+                                should suspend affected operations,
+                                restrict access, or use independent
+                                intervention mechanisms to prevent
+                                further harm.
+                            </p>
+
+                            <span class="role-label">
+                                Responsible: Security and safety teams
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="response-step">
+
+                        <div class="response-number">03</div>
+
+                        <div class="response-step-content">
+
+                            <h3>Escalate</h3>
+
+                            <p>
+                                Notify designated safety leadership.
+                                Refer serious incidents involving
+                                compromised human control to an
+                                independent expert panel when appropriate.
+                            </p>
+
+                            <span class="role-label">
+                                Responsible: Designated safety officer
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="response-step">
+
+                        <div class="response-number">04</div>
+
+                        <div class="response-step-content">
+
+                            <h3>Investigate</h3>
+
+                            <p>
+                                Preserve relevant evidence and
+                                evaluate technical failures,
+                                human decisions, organizational
+                                procedures, and system behavior.
+                            </p>
+
+                            <span class="role-label">
+                                Responsible: Incident investigation team
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="response-step">
+
+                        <div class="response-number">05</div>
+
+                        <div class="response-step-content">
+
+                            <h3>Correct & Reassess</h3>
+
+                            <p>
+                                Address identified failures and
+                                conduct controlled safety testing
+                                to verify that corrective measures
+                                are effective.
+                            </p>
+
+                            <span class="role-label">
+                                Responsible: AI developers and safety engineers
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="response-step">
+
+                        <div class="response-number">06</div>
+
+                        <div class="response-step-content">
+
+                            <h3>Authorize Recovery</h3>
+
+                            <p>
+                                Resume affected operations only after
+                                appropriate human reviewers confirm
+                                that safeguards have been restored
+                                and remaining risks are acceptable.
+                            </p>
+
+                            <span class="role-label">
+                                Responsible: Authorized safety leadership
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Root Cause Investigation -->
+        <section class="section">
+            <div class="container">
+
+                <p class="eyebrow">ROOT CAUSE ANALYSIS</p>
+
+                <h2>Investigate the entire human-AI system.</h2>
+
+                <p class="section-description">
+                    Abnormal AI behavior does not necessarily
+                    indicate deliberate attempts to evade human
+                    control. Investigations should consider technical,
+                    human, and organizational contributing factors.
+                </p>
+
+                <div class="investigation-grid">
+
+                    <article class="investigation-card">
+
+                        <span class="investigation-category">
+                            HUMAN FACTORS
+                        </span>
+
+                        <h3>Human Error & Workload</h3>
+
+                        <ul>
+                            <li>
+                                Were operators overwhelmed
+                                by monitoring demands?
+                            </li>
+                            <li>
+                                Were warning signs overlooked
+                                or misunderstood?
+                            </li>
+                            <li>
+                                Were operators adequately
+                                trained to intervene?
+                            </li>
+                            <li>
+                                Did operators rely excessively
+                                on AI-generated reports?
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <article class="investigation-card">
+
+                        <span class="investigation-category">
+                            TECHNICAL FACTORS
+                        </span>
+
+                        <h3>System Design & Configuration</h3>
+
+                        <ul>
+                            <li>
+                                Were containment boundaries
+                                configured correctly?
+                            </li>
+                            <li>
+                                Did monitoring mechanisms
+                                function as intended?
+                            </li>
+                            <li>
+                                Was the AI granted excessive
+                                permissions?
+                            </li>
+                            <li>
+                                Did intervention mechanisms
+                                fail?
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <article class="investigation-card">
+
+                        <span class="investigation-category">
+                            ORGANIZATIONAL FACTORS
+                        </span>
+
+                        <h3>Governance & Accountability</h3>
+
+                        <ul>
+                            <li>
+                                Were safety responsibilities
+                                clearly assigned?
+                            </li>
+                            <li>
+                                Did development pressures
+                                affect safety decisions?
+                            </li>
+                            <li>
+                                Were testing procedures
+                                sufficient?
+                            </li>
+                            <li>
+                                Were earlier safety concerns
+                                appropriately addressed?
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <article class="investigation-card">
+
+                        <span class="investigation-category">
+                            AI BEHAVIOR
+                        </span>
+
+                        <h3>Objectives & Observed Actions</h3>
+
+                        <ul>
+                            <li>
+                                Did recorded actions differ
+                                from assigned objectives?
+                            </li>
+                            <li>
+                                Did system reports conflict
+                                with independent evidence?
+                            </li>
+                            <li>
+                                Did unexpected behavior occur
+                                repeatedly?
+                            </li>
+                            <li>
+                                What evidence supports
+                                alternative explanations?
+                            </li>
+                        </ul>
+
+                    </article>
+
+                </div>
+
+                <div class="notice framework-notice">
+
+                    <h3>Focus on contributing factors, not assumptions.</h3>
+
+                    <p>
+                        Investigators should avoid attributing an
+                        incident exclusively to AI behavior or
+                        individual human error before examining
+                        the broader system. Effective corrective
+                        actions address underlying system failures
+                        rather than symptoms alone.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Responsible Communication -->
+        <section class="section framework">
+            <div class="container">
+
+                <p class="eyebrow">TRANSPARENCY & PUBLIC UNDERSTANDING</p>
+
+                <h2>Communicate incidents responsibly.</h2>
+
+                <p class="section-description">
+                    Public understanding of AI safety can be
+                    influenced by media coverage, organizational
+                    incentives, and incomplete information.
+                    Incident communication should distinguish
+                    verified evidence from speculation.
+                </p>
+
+                <div class="guideline-grid">
+
+                    <div class="guideline-panel communication-panel">
+
+                        <h3>Recommended reporting practices</h3>
+
+                        <ul>
+                            <li>
+                                Describe observed behavior
+                                using verifiable evidence.
+                            </li>
+                            <li>
+                                Explain the affected system
+                                and known operational boundaries.
+                            </li>
+                            <li>
+                                Identify confirmed consequences
+                                and remaining uncertainties.
+                            </li>
+                            <li>
+                                Describe containment measures
+                                and corrective actions.
+                            </li>
+                            <li>
+                                Follow applicable reporting
+                                and disclosure obligations.
+                            </li>
+                        </ul>
+
+                    </div>
+
+                    <div class="guideline-panel communication-panel">
+
+                        <h3>Practices to avoid</h3>
+
+                        <ul>
+                            <li>
+                                Attributing intentions without
+                                sufficient evidence.
+                            </li>
+                            <li>
+                                Exaggerating system capabilities
+                                or potential consequences.
+                            </li>
+                            <li>
+                                Presenting unverified claims
+                                as established facts.
+                            </li>
+                            <li>
+                                Minimizing confirmed safety
+                                failures or withholding required reports.
+                            </li>
+                            <li>
+                                Publicly exposing sensitive
+                                security or personal information.
+                            </li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <div class="communication-example">
+
+                    <p class="eyebrow">ILLUSTRATIVE EXAMPLE</p>
+
+                    <h3>Distinguish evidence from interpretation.</h3>
+
+                    <div class="communication-comparison">
+
+                        <div>
+
+                            <span class="example-label example-poor">
+                                Unsupported interpretation
+                            </span>
+
+                            <p>
+                                "The AI intentionally escaped its
+                                sandbox because it wanted to
+                                gain independence from humans."
+                            </p>
+
+                        </div>
+
+                        <div>
+
+                            <span class="example-label example-good">
+                                Evidence-based reporting
+                            </span>
+
+                            <p>
+                                "Independent monitoring identified
+                                an unauthorized external access attempt.
+                                Operations were suspended while the
+                                safety team investigated the cause."
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Supporting Resources -->
+        <section class="section">
+            <div class="container">
+
+                <p class="eyebrow">RESEARCH FOUNDATION</p>
+
+                <h2>Supporting resources</h2>
+
+                <div class="resource-list">
+
+                    <a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <strong>
+                            NIST SP 800-61 Revision 3:
+                            Incident Response Recommendations
+                        </strong>
+
+                        <p>
+                            Cybersecurity incident response,
+                            risk management, and recovery guidance.
+                        </p>
+
+                    </a>
+
+                    <a href="https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <strong>
+                            OWASP AI Agent Security Cheat Sheet
+                        </strong>
+
+                        <p>
+                            Guidance for AI agent monitoring,
+                            security controls, and human oversight.
+                        </p>
+
+                    </a>
+
+                    <a href="https://doi.org/10.6028/NIST.AI.600-1"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <strong>
+                            NIST Generative AI Risk Management Profile
+                        </strong>
+
+                        <p>
+                            Guidance for evaluating and managing
+                            generative AI risks.
+                        </p>
+
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Next Steps -->
+        <section class="next-step">
+            <div class="container">
+
+                <h2>Prevent the next incident.</h2>
+
+                <p>
+                    Reassess system safeguards and human oversight
+                    procedures before authorizing continued operation.
+                </p>
+
+                <a href="assessment.html" class="btn btn-primary">
+                    Start Safety Assessment →
+                </a>
+
+            </div>
+        </section>
+
+        <section class="disclaimer">
+            <div class="container">
+
+                <strong>Academic prototype</strong>
+
+                <p>
+                    These incident response procedures and assessment
+                    rules are proposed educational recommendations
+                    developed for Human Systems Engineering at the
+                    University of Pennsylvania. They have not been
+                    validated for operational safety decisions.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <div>
+                <h3>AI Control Initiative</h3>
+                <p>Advancing AI. Preserving human control.</p>
+            </div>
+
+            <div class="footer-academic">
+                <p>University of Pennsylvania</p>
+                <p>ESE 5430 | Human Systems Engineering</p>
+                <p>Team 10 · 2026</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

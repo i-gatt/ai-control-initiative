@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Control Initiative | Prevention Guidelines</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-symbol">AICI</span>
+                <span>AI Control Initiative</span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="detection.html">Detection</a></li>
+                <li><a href="prevention.html" class="active"
+                       aria-current="page">Prevention</a></li>
+                <li><a href="response.html">Incident Response</a></li>
+                <li><a href="assessment.html">Safety Assessment</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="page-hero">
+            <div class="container">
+
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Prevention Guidelines</span>
+                </div>
+
+                <p class="eyebrow">02 — PREVENT</p>
+
+                <h1>Build safety into every system.</h1>
+
+                <p class="hero-description">
+                    Establish safeguards throughout the AI development
+                    lifecycle to minimize the risk of uncontrolled
+                    behavior while supporting continued innovation.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="section">
+            <div class="container">
+
+                <p class="eyebrow">PROPOSED SAFETY FRAMEWORK</p>
+
+                <h2>Prevention begins before deployment.</h2>
+
+                <p class="section-description">
+                    Organizations should establish technical safeguards,
+                    human oversight procedures, and organizational
+                    responsibilities before granting AI systems
+                    consequential autonomous capabilities.
+                </p>
+
+                <div class="notice framework-notice">
+
+                    <h3>About these requirements</h3>
+
+                    <p>
+                        The following requirements constitute a proposed
+                        safety framework developed by the AI Control
+                        Initiative. They draw upon established AI risk
+                        management and security guidance but do not
+                        represent existing legal obligations.
+                    </p>
+
+                </div>
+
+                <!-- Lifecycle -->
+                <p class="eyebrow">AI DEVELOPMENT LIFECYCLE</p>
+
+                <h2>Safety at every stage.</h2>
+
+                <div class="lifecycle-grid">
+
+                    <article class="lifecycle-step">
+                        <span class="lifecycle-number">01</span>
+                        <h3>Design</h3>
+                        <p>
+                            Define objectives, authorized capabilities,
+                            operational boundaries, and human authority.
+                        </p>
+                    </article>
+
+                    <article class="lifecycle-step">
+                        <span class="lifecycle-number">02</span>
+                        <h3>Test</h3>
+                        <p>
+                            Evaluate system behavior in controlled
+                            environments and verify safety mechanisms.
+                        </p>
+                    </article>
+
+                    <article class="lifecycle-step">
+                        <span class="lifecycle-number">03</span>
+                        <h3>Deploy</h3>
+                        <p>
+                            Require documented human authorization
+                            before granting operational access.
+                        </p>
+                    </article>
+
+                    <article class="lifecycle-step">
+                        <span class="lifecycle-number">04</span>
+                        <h3>Monitor</h3>
+                        <p>
+                            Continuously evaluate behavior and
+                            reassess safeguards as capabilities change.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Safety Requirements -->
+        <section class="section framework">
+            <div class="container">
+
+                <p class="eyebrow">SAFETY REQUIREMENTS</p>
+
+                <h2>Six requirements for maintaining human control.</h2>
+
+                <p class="section-description">
+                    Select each requirement to review its purpose,
+                    proposed implementation measures, responsible
+                    personnel, and verification criteria.
+                </p>
+
+                <div class="requirements-directory threat-directory">
+
+                    <!-- SR-01 -->
+                    <details class="threat-card">
+
+                        <summary>
+
+                            <div class="requirement-number">SR-01</div>
+
+                            <div class="threat-heading">
+                                <h3>Human Oversight & Intervention</h3>
+                                <p>
+                                    Maintain meaningful human authority
+                                    over consequential AI operations.
+                                </p>
+                            </div>
+
+                            <span class="expand-icon"
+                                  aria-hidden="true">+</span>
+
+                        </summary>
+
+                        <div class="threat-body">
+
+                            <div class="requirement-statement">
+                                <h4>Proposed requirement</h4>
+                                <p>
+                                    Organizations shall establish human
+                                    supervision and independent intervention
+                                    mechanisms appropriate to the AI system's
+                                    capabilities and potential consequences.
+                                </p>
+                            </div>
+
+                            <div class="guideline-grid">
+
+                                <div class="guideline-panel">
+                                    <h4>Implementation measures</h4>
+                                    <ul>
+                                        <li>
+                                            Assign a designated human
+                                            supervisor with clear authority.
+                                        </li>
+                                        <li>
+                                            Require human authorization
+                                            for high-impact actions.
+                                        </li>
+                                        <li>
+                                            Maintain independent pause
+                                            and shutdown capabilities.
+                                        </li>
+                                        <li>
+                                            Train operators to recognize
+                                            and respond to abnormal behavior.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="guideline-panel">
+                                    <h4>Verification criteria</h4>
+                                    <ul>
+                                        <li>
+                                            Human intervention procedures
+                                            are documented.
+                                        </li>
+                                        <li>
+                                            Override mechanisms have been
+                                            successfully tested.
+                                        </li>
+                                        <li>
+                                            Operators understand their
+                                            authority and responsibilities.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <div class="responsibility">
+                                <strong>Responsible personnel</strong>
+                                <p>
+                                    AI safety engineers, system operators,
+                                    and designated safety leadership.
+                                </p>
+                            </div>
+
+                            <p class="source-note">
+                                Research foundation:
+                                <a href="https://owaspai.org/docs/1_general_controls/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    OWASP AI Exchange — Oversight
+                                </a>
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <!-- SR-02 -->
+                    <details class="threat-card">
+
+                        <summary>
+
+                            <div class="requirement-number">SR-02</div>
+
+                            <div class="threat-heading">
+                                <h3>Sandbox Containment</h3>
+                                <p>
+                                    Restrict AI systems to authorized
+                                    testing and execution environments.
+                                </p>
+                            </div>
+
+                            <span class="expand-icon"
+                                  aria-hidden="true">+</span>
+
+                        </summary>
+
+                        <div class="threat-body">
+
+                            <div class="requirement-statement">
+                                <h4>Proposed requirement</h4>
+                                <p>
+                                    Organizations shall establish controlled
+                                    execution environments for AI systems
+                                    capable of interacting with external tools,
+                                    networks, or computational resources.
+                                </p>
+                            </div>
+
+                            <div class="guideline-grid">
+
+                                <div class="guideline-panel">
+                                    <h4>Implementation measures</h4>
+                                    <ul>
+                                        <li>
+                                            Separate testing environments
+                                            from production systems.
+                                        </li>
+                                        <li>
+                                            Restrict network access to
+                                            explicitly authorized resources.
+                                        </li>
+                                        <li>
+                                            Prevent unnecessary access to
+                                            sensitive data and credentials.
+                                        </li>
+                                        <li>
+                                            Establish independent
+                                            containment mechanisms.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="guideline-panel">
+                                    <h4>Verification criteria</h4>
+                                    <ul>
+                                        <li>
+                                            Authorized environment
+                                            boundaries are documented.
+                                        </li>
+                                        <li>
+                                            Access restrictions are
+                                            independently tested.
+                                        </li>
+                                        <li>
+                                            Suspected containment failures
+                                            trigger appropriate alerts.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <div class="responsibility">
+                                <strong>Responsible personnel</strong>
+                                <p>
+                                    Security engineers, infrastructure
+                                    administrators, and AI developers.
+                                </p>
+                            </div>
+
+                            <p class="source-note">
+                                Research foundation:
+                                <a href="https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    OWASP AI Agent Security Cheat Sheet
+                                </a>
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <!-- SR-03 -->
+                    <details class="threat-card">
+
+                        <summary>
+
+                            <div class="requirement-number">SR-03</div>
+
+                            <div class="threat-heading">
+                                <h3>Independent Monitoring & Logging</h3>
+                                <p>
+                                    Preserve reliable human visibility
+                                    into AI system behavior.
+                                </p>
+                            </div>
+
+                            <span class="expand-icon"
+                                  aria-hidden="true">+</span>
+
+                        </summary>
+
+                        <div class="threat-body">
+
+                            <div class="requirement-statement">
+                                <h4>Proposed requirement</h4>
+                                <p>
+                                    Organizations shall maintain monitoring
+                                    systems and activity records that do not
+                                    depend solely on an AI system's own
+                                    description of its behavior.
+                                </p>
+                            </div>
+
+                            <div class="guideline-grid">
+
+                                <div class="guideline-panel">
+                                    <h4>Implementation measures</h4>
+                                    <ul>
+                                        <li>
+                                            Record consequential system
+                                            actions independently.
+                                        </li>
+                                        <li>
+                                            Protect activity logs from
+                                            unauthorized modification.
+                                        </li>
+                                        <li>
+                                            Establish alerts for abnormal
+                                            or unauthorized behavior.
+                                        </li>
+                                        <li>
+                                            Verify consequential AI
+                                            reports against external evidence.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="guideline-panel">
+                                    <h4>Verification criteria</h4>
+                                    <ul>
+                                        <li>
+                                            Operators can reconstruct
+                                            consequential system actions.
+                                        </li>
+                                        <li>
+                                            Monitoring failures are
+                                            identifiable.
+                                        </li>
+                                        <li>
+                                            Alerts provide sufficient
+                                            information for human response.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <div class="responsibility">
+                                <strong>Responsible personnel</strong>
+                                <p>
+                                    Monitoring teams, security engineers,
+                                    and designated human operators.
+                                </p>
+                            </div>
+
+                            <p class="source-note">
+                                Research foundation:
+                                <a href="https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    OWASP AI Agent Security — Monitoring
+                                </a>
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <!-- SR-04 -->
+                    <details class="threat-card">
+
+                        <summary>
+
+                            <div class="requirement-number">SR-04</div>
+
+                            <div class="threat-heading">
+                                <h3>Pre-Deployment Safety Testing</h3>
+                                <p>
+                                    Evaluate dangerous capabilities and
+                                    safeguard effectiveness before release.
+                                </p>
+                            </div>
+
+                            <span class="expand-icon"
+                                  aria-hidden="true">+</span>
+
+                        </summary>
+
+                        <div class="threat-body">
+
+                            <div class="requirement-statement">
+                                <h4>Proposed requirement</h4>
+                                <p>
+                                    Organizations shall conduct documented
+                                    safety evaluations before deploying AI
+                                    systems or substantially expanding their
+                                    operational capabilities.
+                                </p>
+                            </div>
+
+                            <div class="guideline-grid">
+
+                                <div class="guideline-panel">
+                                    <h4>Implementation measures</h4>
+                                    <ul>
+                                        <li>
+                                            Evaluate behavior under
+                                            unexpected operating conditions.
+                                        </li>
+                                        <li>
+                                            Test reporting reliability
+                                            and adherence to assigned boundaries.
+                                        </li>
+                                        <li>
+                                            Verify that human intervention
+                                            remains effective.
+                                        </li>
+                                        <li>
+                                            Require independent expert review
+                                            for high-risk systems.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="guideline-panel">
+                                    <h4>Verification criteria</h4>
+                                    <ul>
+                                        <li>
+                                            Evaluation procedures and
+                                            results are documented.
+                                        </li>
+                                        <li>
+                                            Identified critical safety
+                                            failures are addressed.
+                                        </li>
+                                        <li>
+                                            Deployment decisions receive
+                                            appropriate human authorization.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <div class="responsibility">
+                                <strong>Responsible personnel</strong>
+                                <p>
+                                    AI evaluation teams, safety researchers,
+                                    and independent reviewers where appropriate.
+                                </p>
+                            </div>
+
+                            <p class="source-note">
+                                Research foundation:
+                                <a href="https://doi.org/10.6028/NIST.AI.600-1"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    NIST Generative AI Risk Management Profile
+                                </a>
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <!-- SR-05 -->
+                    <details class="threat-card">
+
+                        <summary>
+
+                            <div class="requirement-number">SR-05</div>
+
+                            <div class="threat-heading">
+                                <h3>Restricted Autonomy & Permissions</h3>
+                                <p>
+                                    Limit independent actions to explicitly
+                                    authorized objectives and capabilities.
+                                </p>
+                            </div>
+
+                            <span class="expand-icon"
+                                  aria-hidden="true">+</span>
+
+                        </summary>
+
+                        <div class="threat-body">
+
+                            <div class="requirement-statement">
+                                <h4>Proposed requirement</h4>
+                                <p>
+                                    Organizations shall grant AI systems
+                                    only the permissions and operational
+                                    capabilities necessary to perform
+                                    their authorized functions.
+                                </p>
+                            </div>
+
+                            <div class="guideline-grid">
+
+                                <div class="guideline-panel">
+                                    <h4>Implementation measures</h4>
+                                    <ul>
+                                        <li>
+                                            Define explicit task objectives
+                                            and operational boundaries.
+                                        </li>
+                                        <li>
+                                            Apply the principle of
+                                            least privilege.
+                                        </li>
+                                        <li>
+                                            Require human approval for
+                                            consequential permission changes.
+                                        </li>
+                                        <li>
+                                            Establish appropriate limits
+                                            on resource usage and autonomy.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="guideline-panel">
+                                    <h4>Verification criteria</h4>
+                                    <ul>
+                                        <li>
+                                            Granted permissions correspond
+                                            to authorized system functions.
+                                        </li>
+                                        <li>
+                                            Unauthorized actions are
+                                            prevented or safely contained.
+                                        </li>
+                                        <li>
+                                            Changes to system permissions
+                                            require appropriate approval.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <div class="responsibility">
+                                <strong>Responsible personnel</strong>
+                                <p>
+                                    AI developers, system administrators,
+                                    and security engineers.
+                                </p>
+                            </div>
+
+                            <p class="source-note">
+                                Research foundation:
+                                <a href="https://owaspai.org/docs/1_general_controls/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    OWASP AI Exchange — Least Model Privilege
+                                </a>
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <!-- SR-06 -->
+                    <details class="threat-card">
+
+                        <summary>
+
+                            <div class="requirement-number">SR-06</div>
+
+                            <div class="threat-heading">
+                                <h3>Organizational Accountability</h3>
+                                <p>
+                                    Establish clear ownership of AI
+                                    safety decisions and responsibilities.
+                                </p>
+                            </div>
+
+                            <span class="expand-icon"
+                                  aria-hidden="true">+</span>
+
+                        </summary>
+
+                        <div class="threat-body">
+
+                            <div class="requirement-statement">
+                                <h4>Proposed requirement</h4>
+                                <p>
+                                    Organizations shall establish documented
+                                    governance procedures that define
+                                    responsibility for AI safety,
+                                    deployment authorization, incident
+                                    reporting, and corrective actions.
+                                </p>
+                            </div>
+
+                            <div class="guideline-grid">
+
+                                <div class="guideline-panel">
+                                    <h4>Implementation measures</h4>
+                                    <ul>
+                                        <li>
+                                            Assign ownership of AI
+                                            safety decisions.
+                                        </li>
+                                        <li>
+                                            Establish internal incident
+                                            reporting and escalation channels.
+                                        </li>
+                                        <li>
+                                            Document safety evaluations
+                                            and deployment approvals.
+                                        </li>
+                                        <li>
+                                            Reassess safeguards following
+                                            incidents or capability changes.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="guideline-panel">
+                                    <h4>Verification criteria</h4>
+                                    <ul>
+                                        <li>
+                                            Safety responsibilities
+                                            are clearly documented.
+                                        </li>
+                                        <li>
+                                            Employees understand how
+                                            to report safety concerns.
+                                        </li>
+                                        <li>
+                                            Corrective actions receive
+                                            appropriate review and follow-up.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <div class="responsibility">
+                                <strong>Responsible personnel</strong>
+                                <p>
+                                    Company leadership, AI governance teams,
+                                    and designated safety officers.
+                                </p>
+                            </div>
+
+                            <p class="source-note">
+                                Research foundation:
+                                <a href="https://doi.org/10.6028/NIST.AI.600-1"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    NIST Generative AI Risk Management Profile
+                                </a>
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Risk-Based Approach -->
+        <section class="section">
+            <div class="container">
+
+                <p class="eyebrow">PROPORTIONAL SAFETY</p>
+
+                <h2>Match safeguards to system risk.</h2>
+
+                <p class="section-description">
+                    AI systems differ in autonomy, permissions,
+                    operating environments, and potential consequences.
+                    Safety requirements should reflect these differences
+                    rather than impose identical restrictions on every
+                    AI application.
+                </p>
+
+                <div class="risk-table-wrapper">
+
+                    <table class="risk-table">
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Risk level</th>
+                                <th scope="col">System characteristics</th>
+                                <th scope="col">Proposed safety measures</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>
+                                    <span class="risk-label risk-low">
+                                        Low
+                                    </span>
+                                </td>
+                                <td>
+                                    Limited autonomy and no consequential
+                                    external actions.
+                                </td>
+                                <td>
+                                    Baseline testing, documented boundaries,
+                                    and assigned human responsibility.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <span class="risk-label risk-moderate">
+                                        Moderate
+                                    </span>
+                                </td>
+                                <td>
+                                    Limited tool access or authorized
+                                    interactions with internal resources.
+                                </td>
+                                <td>
+                                    Access restrictions, independent logging,
+                                    and human approval for consequential actions.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <span class="risk-label risk-high">
+                                        High
+                                    </span>
+                                </td>
+                                <td>
+                                    Significant autonomy or access to
+                                    consequential external resources.
+                                </td>
+                                <td>
+                                    Controlled testing, continuous monitoring,
+                                    independent review, and verified intervention.
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <span class="risk-label risk-critical">
+                                        Critical
+                                    </span>
+                                </td>
+                                <td>
+                                    Evidence of compromised containment,
+                                    failed intervention, or unreliable oversight.
+                                </td>
+                                <td>
+                                    Suspend deployment or affected operations
+                                    until control is restored and independently
+                                    reassessed.
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p class="table-note">
+                    This risk classification is an illustrative component
+                    of the proposed AICI framework. It is not a validated
+                    risk scoring system or official regulatory classification.
+                    Actual risk also depends on context and potential harm.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Human Systems Principles -->
+        <section class="section framework">
+            <div class="container">
+
+                <p class="eyebrow">HUMAN-CENTERED PREVENTION</p>
+
+                <h2>Design for effective human oversight.</h2>
+
+                <div class="principles-grid">
+
+                    <div class="principle">
+                        <h3>Appropriate Workload</h3>
+                        <p>
+                            Allocate monitoring responsibilities
+                            according to system risk and avoid
+                            overwhelming operators with unnecessary alerts.
+                        </p>
+                    </div>
+
+                    <div class="principle">
+                        <h3>Situational Awareness</h3>
+                        <p>
+                            Provide operators with accurate information
+                            about current system behavior, operational
+                            boundaries, and emerging risks.
+                        </p>
+                    </div>
+
+                    <div class="principle">
+                        <h3>Meaningful Authority</h3>
+                        <p>
+                            Ensure that human supervisors have both
+                            the authority and technical capability
+                            to intervene when necessary.
+                        </p>
+                    </div>
+
+                    <div class="principle">
+                        <h3>Appropriate Trust</h3>
+                        <p>
+                            Encourage reliance on verified system
+                            capabilities rather than unsupported
+                            assumptions about AI reliability.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Next Steps -->
+        <section class="next-step">
+            <div class="container">
+
+                <h2>Is your AI system ready for deployment?</h2>
+
+                <p>
+                    Use our proposed safety assessment to identify
+                    missing safeguards and areas requiring
+                    further human review.
+                </p>
+
+                <a href="assessment.html" class="btn btn-primary">
+                    Start Safety Assessment →
+                </a>
+
+            </div>
+        </section>
+
+        <section class="disclaimer">
+            <div class="container">
+
+                <strong>Academic prototype</strong>
+
+                <p>
+                    This framework presents proposed safety requirements
+                    developed for Human Systems Engineering at the
+                    University of Pennsylvania. These requirements
+                    do not constitute legal advice, official
+                    regulations, or validated safety certification.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <div>
+                <h3>AI Control Initiative</h3>
+                <p>Advancing AI. Preserving human control.</p>
+            </div>
+
+            <div class="footer-academic">
+                <p>University of Pennsylvania</p>
+                <p>ESE 5430 | Human Systems Engineering</p>
+                <p>Team 10 · 2026</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
