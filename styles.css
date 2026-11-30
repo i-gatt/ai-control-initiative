@@ -1802,3 +1802,66 @@ h3 {
     }
 
 }
+
+/* photo test */
+
+
+/* =========================================
+   HOMEPAGE BACKGROUND IMAGE
+========================================= */
+
+.hero {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(15, 10, 40, 0.88) 0%,
+            rgba(15, 10, 40, 0.60) 50%,
+            rgba(15, 10, 40, 0.20) 100%
+        ),
+        url("network.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Homepage title */
+
+.hero h1 {
+    color: #ffffff;
+}
+
+.hero h1 span {
+    color: #c4b5fd;
+}
+
+/* Homepage subtitle */
+
+.hero .eyebrow {
+    color: #d8ccff;
+}
+
+.hero .hero-description {
+    color: #e5e1f0;
+}
+
+/* Homepage buttons */
+
+.hero .btn-primary {
+    background: #6552b3;
+    color: #ffffff;
+}
+
+.hero .btn-primary:hover {
+    background: #51429a;
+}
+
+.hero .btn-secondary {
+    color: #ffffff;
+    border-color: #c4b5fd;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.hero .btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
